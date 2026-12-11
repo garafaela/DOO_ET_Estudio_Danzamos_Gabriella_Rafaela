@@ -68,12 +68,17 @@ public class MainController {
             Scene scene = new Scene(fxmlLoader.load(), 700, 500);
             scene.getStylesheets().add(Application.class.getResource("estilos.css").toExternalForm());
             SecondaryController secondaryController = fxmlLoader.getController();
+            secondaryController.setRepository(repo);
 
             Stage stage = new Stage();
             stage.setTitle("Registrar Cursos");
             stage.setScene(scene);
             stage.showAndWait();
 
+            if(secondaryController.isGuardarExitoso()){
+                actualizarListaObservable();
+                this.lblMensaje.setText("¡Curso registrado exitosamente!");
+            }
         } catch (IOException e) {
             lblMensaje.setText("No se pudo abrir el editor. ("+e.getMessage()+")");
         }
@@ -91,12 +96,18 @@ public class MainController {
             Scene scene = new Scene(fxmlLoader.load(), 700, 500);
             scene.getStylesheets().add(Application.class.getResource("estilos.css").toExternalForm());
             SecondaryController secondaryController = fxmlLoader.getController();
+            secondaryController.setRepository(repo);
+            secondaryController.cargarCursoEditable(seleccion);
 
             Stage stage = new Stage();
             stage.setTitle("Editor de Cursos");
             stage.setScene(scene);
             stage.showAndWait();
 
+            if(secondaryController.isGuardarExitoso()){
+                actualizarListaObservable();
+                this.lblMensaje.setText("¡Curso actualizado exitosamente!");
+            }
         } catch (IOException e) {
             lblMensaje.setText("No se pudo abrir el editor. ("+e.getMessage()+")");
         }
@@ -154,7 +165,7 @@ public class MainController {
         actualizarContadores();
     }
 
-    // ACTUALIZA CONTADORES CURSOS Y TOTAL RECAUDADO
+    // I4: INDICADORES PERMANENTES > ACTUALIZA CONTADORES PERMANENTES DE CURSOS Y SUMA TOTAL RECAUDADO DE ACUERDO A CUPOS OCUPADOS*PAGO MENSUALIDAD
     private void actualizarContadores(){
         int totalCursos = this.cursos.size();
         int programados = 0;
