@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="539.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ga.rafaela.doo_et_estudio_danzamos_gabriella_rafaela.controller.MainController">
+    <top>
+        <VBox prefHeight="91.0" prefWidth="765.0" BorderPane.alignment="CENTER">
+            <children>
+                <Label prefHeight="17.0" prefWidth="222.0" text=" Estudio Danzamos">
+                    <font>
+                        <Font name="System Bold Italic" size="18.0" />
+                    </font></Label>
+                <Label prefHeight="17.0" prefWidth="201.0" text="  Gestor de Cursos">
+                    <font>
+                        <Font name="System Italic" size="12.0" />
+                    </font></Label>
+                <HBox alignment="TOP_RIGHT" prefHeight="16.0" prefWidth="786.0">
+                    <children>
+                        <Label layoutX="501.0" layoutY="10.0" text=" Total Cursos: ">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblTotalCursos" layoutX="427.0" layoutY="10.0" text="0 ">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label text=" Programados: " textFill="ORANGE">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblProgramados" text="0 " textFill="ORANGE">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="719.0" layoutY="10.0" text=" En Curso: " textFill="GREEN">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblEnCurso" layoutX="719.0" layoutY="10.0" text="0 " textFill="GREEN">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="663.0" layoutY="10.0" text=" Finalizados: " textFill="BLUE">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblFinalizados" layoutX="635.0" layoutY="10.0" text="0 " textFill="BLUE">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="607.0" layoutY="10.0" text=" Cancelados: " textFill="RED">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <Label fx:id="lblCancelados" layoutX="579.0" layoutY="10.0" text="0  " textFill="RED">
+                            <font>
+                                <Font name="System Bold Italic" size="10.0" />
+                            </font>
+                        </Label>
+                    </children></HBox>
+                <HBox prefHeight="46.0" prefWidth="765.0">
+                    <children>
+                        <Label text="  Búsqueda por Código:  ">
+                            <font>
+                                <Font name="System Italic" size="10.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txtBuscarCodigo" prefHeight="25.0" prefWidth="181.0" promptText="&quot;CED-001&quot;">
+                            <font>
+                                <Font name="System Italic" size="12.0" />
+                            </font>
+                        </TextField>
+                    </children></HBox>
+            </children>
+        </VBox>
+    </top>
+    <bottom>
+        <HBox alignment="TOP_CENTER" prefHeight="88.0" prefWidth="765.0" BorderPane.alignment="CENTER">
+            <children>
+                <VBox alignment="TOP_CENTER" prefHeight="88.0" prefWidth="893.0">
+                    <children>
+                        <HBox alignment="TOP_RIGHT" prefHeight="17.0" prefWidth="815.0">
+                            <children>
+                                <Label alignment="CENTER_RIGHT" contentDisplay="RIGHT" prefHeight="15.0" prefWidth="99.0" text=" Total Recaudado: ">
+                                    <font>
+                                        <Font name="System Bold Italic" size="10.0" />
+                                    </font>
+                                </Label>
+                                <Label fx:id="lblTotalRecaudado" alignment="CENTER" text="0  ">
+                                    <font>
+                                        <Font name="System Bold Italic" size="10.0" />
+                                    </font>
+                                </Label>
+                            </children>
+                        </HBox>
+                        <Label fx:id="lblMensaje" alignment="CENTER" contentDisplay="CENTER" prefHeight="43.0" prefWidth="670.0" />
+                        <HBox alignment="TOP_CENTER" prefHeight="41.0" prefWidth="878.0">
+                            <children>
+                                <Button fx:id="btnRegistrarCurso" mnemonicParsing="false" onAction="#onRegistrarCurso" prefHeight="25.0" prefWidth="115.0" text="Registrar Curso" />
+                                <Button fx:id="btnEditarCurso" alignment="CENTER" mnemonicParsing="false" onAction="#onEditarCurso" prefHeight="25.0" prefWidth="92.0" text="Editar Curso" />
+                                <Button fx:id="btnEliminar" layoutX="298.0" layoutY="10.0" mnemonicParsing="false" onAction="#onEliminarCurso" prefHeight="25.0" prefWidth="98.0" text="Eliminar Curso" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children></HBox>
+    </bottom>
+    <center>
+        <TableView fx:id="tablaCursos" prefHeight="360.0" prefWidth="1042.0" BorderPane.alignment="CENTER">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="66.99999749660492" text="Código" />
+                <TableColumn fx:id="colTipoCurso" prefWidth="73.66667175292969" text="Tipo Curso" />
+                <TableColumn fx:id="colNombreCurso" prefWidth="176.0" text="Nombre Curso" />
+                <TableColumn fx:id="colDiaCurso" minWidth="0.0" prefWidth="61.000030517578125" text="Día" />
+                <TableColumn fx:id="colHoraInicio" prefWidth="78.0" text="Hora" />
+                <TableColumn fx:id="colProfesor" prefWidth="117.33331298828125" text="Profesor" />
+                <TableColumn fx:id="colEstado" prefWidth="86.66668701171875" text="Estado" />
+                <TableColumn fx:id="colValorMensualidad" prefWidth="115.33331298828125" text="Valor Mensualidad" />
+                <TableColumn fx:id="colValorClaseSuelta" prefWidth="111.3333740234375" text="Valor Clase Suelta" />
+                <TableColumn fx:id="colCuposDisponibles" prefWidth="111.33331298828125" text="Cupos Disponibles" />
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
