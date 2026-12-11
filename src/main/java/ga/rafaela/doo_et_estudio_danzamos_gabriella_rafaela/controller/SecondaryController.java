@@ -28,6 +28,7 @@ public class SecondaryController {
     @FXML private ComboBox<Integer> cmbDuracionCicloSemanas;
     @FXML private Label lblMensaje;
     @FXML private Button btnGuardar;
+    @FXML private Button btnBorrar;
     @FXML private Button btnCancelar;
 
     // ATRIBUTOS FINAL, REPO ES EL MISMO QUE MAINCONTROLLER
@@ -135,9 +136,14 @@ public class SecondaryController {
         stage.close();
     }
 
-    @FXML void onCancelar(){
+    @FXML void onBorrar(){
         actualizarCamposHabilitados(null);
         limpiarCampos();
+    }
+
+    @FXML void onCancelar(){
+        Stage stage = (Stage) btnCancelar.getScene().getWindow();
+        stage.close();
     }
 
     // MÉTODOS AUXILIARES
@@ -159,7 +165,11 @@ public class SecondaryController {
 
     // DEFINE CAMBOS HABILITADOS Y DESHABILITADOS DEPENDIENDO DEL TIPO DE CURSO
     private void actualizarCamposHabilitados(String tipo){
+        if (cursoEditable != null){
+            this.btnBorrar.setDisable(true);
+        }
         if (tipo == null){
+            this.cmbTipoCurso.setDisable(false);
             this.txtCodigo.setDisable(true);
             this.txtNombre.setDisable(true);
             this.cmbDia.setDisable(true);

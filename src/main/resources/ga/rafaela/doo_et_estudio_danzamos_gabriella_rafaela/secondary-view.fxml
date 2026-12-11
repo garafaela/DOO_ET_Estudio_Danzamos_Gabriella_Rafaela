@@ -54,7 +54,7 @@
                         <ComboBox fx:id="cmbTipoCurso" prefHeight="25.0" prefWidth="142.0" promptText="Selecciona un tipo" GridPane.columnIndex="2" />
                         <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="2" GridPane.rowIndex="8">
                             <children>
-                                <TextField fx:id="txtCuposOcupados" prefHeight="25.0" prefWidth="26.0" promptText="0" />
+                                <TextField fx:id="txtCuposOcupados" prefHeight="25.0" prefWidth="47.0" promptText="0" />
                             </children>
                         </HBox>
                         <HBox alignment="CENTER_LEFT" layoutX="122.0" layoutY="290.0" prefHeight="100.0" prefWidth="200.0" />
@@ -161,13 +161,14 @@
     <bottom>
         <HBox alignment="CENTER_RIGHT" prefHeight="61.0" prefWidth="600.0" BorderPane.alignment="CENTER">
             <children>
-                <Label fx:id="lblMensaje" alignment="CENTER" contentDisplay="CENTER" prefHeight="50.0" prefWidth="362.0" />
+                <Label fx:id="lblMensaje" alignment="CENTER" contentDisplay="CENTER" prefHeight="50.0" prefWidth="352.0" />
                 <VBox prefHeight="43.0" prefWidth="247.0">
                     <children>
-                        <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0">
+                        <HBox alignment="CENTER_LEFT" prefHeight="61.0" prefWidth="277.0">
                             <children>
                                 <Button fx:id="btnGuardar" mnemonicParsing="false" onAction="#onGuardar" prefHeight="25.0" prefWidth="134.0" text="Guardar" />
-                                <Button fx:id="btnCancelar" mnemonicParsing="false" onAction="#onCancelar" prefHeight="25.0" prefWidth="97.0" text="Cancelar" />
+                                <Button fx:id="btnBorrar" mnemonicParsing="false" onAction="#onBorrar" prefHeight="25.0" prefWidth="97.0" text="Borrar" />
+                        <Button fx:id="btnCancelar" layoutX="144.0" layoutY="28.0" mnemonicParsing="false" onAction="#onCancelar" prefHeight="25.0" prefWidth="97.0" text="Cancelar" />
                             </children>
                         </HBox>
                     </children>

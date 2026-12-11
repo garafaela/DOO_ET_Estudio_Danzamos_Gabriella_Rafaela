@@ -13,9 +13,9 @@ import java.util.List;
 public class CursoDAOMySQL implements CursoDAO {
     // ATRIBUTOS FINAL
     private static final String SELECT_ALL = "SELECT * FROM curso";
-    private static final String INSERT_BASICO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,requiere_antideslizantes,duracion_sesion) VALUES(1,?,?,?,?,?,?,?,?,?)";
-    private static final String INSERT_INTERMEDIO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,incluye_barra,requiere_zapatillas_punta) VALUES(2,?,?,?,?,?,?,?,?,?)";
-    private static final String INSERT_AVANZADO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,incluye_prep_obra,duracion_ciclo) VALUES(3,?,?,?,?,?,?,?,?,?)";
+    private static final String INSERT_BASICO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,requiere_antideslizantes,duracion_sesion) VALUES(1,?,?,?,?,?,?,?,?,?,?)";
+    private static final String INSERT_INTERMEDIO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,incluye_barra,requiere_zapatillas_punta) VALUES(2,?,?,?,?,?,?,?,?,?,?)";
+    private static final String INSERT_AVANZADO = "INSERT INTO curso(id_tipo,codigo_curso,nombre_curso,dia_curso,hora_inicio,cupos_totales,cupos_ocupados,estado,rut_profesor,incluye_prep_obra,duracion_ciclo) VALUES(3,?,?,?,?,?,?,?,?,?,?)";
     private static final String UPDATE_BASICO = "UPDATE curso SET id_tipo = 1, codigo_curso = ?, nombre_curso = ?, dia_curso = ?, hora_inicio = ?, cupos_totales = ?, cupos_ocupados = ?, estado = ?, rut_profesor = ?, requiere_antideslizantes = ?, duracion_sesion = ? WHERE id = ?";
     private static final String UPDATE_INTERMEDIO = "UPDATE curso SET id_tipo = 2, codigo_curso = ?, nombre_curso = ?, dia_curso = ?, hora_inicio = ?, cupos_totales = ?, cupos_ocupados = ?, estado = ?, rut_profesor = ?,  incluye_barra = ?, requiere_zapatillas_punta = ? WHERE id = ?";
     private static final String UPDATE_AVANZADO = "UPDATE curso SET id_tipo = 3, codigo_curso = ?, nombre_curso = ?, dia_curso = ?, hora_inicio = ?, cupos_totales = ?, cupos_ocupados = ?, estado = ?, rut_profesor = ?, incluye_prep_obra = ?, duracion_ciclo = ? WHERE id = ?";
