@@ -29,6 +29,7 @@ public class ProfesoresCatalogo {
         return copiaTodos;
     }
 
+    // SIRVE AL MAPEAR EL CURSO PARA LINKEARLO AL PROFE
     public Profesor buscarRut(String rut){
         if (rut == null || rut.isBlank()){
             throw new IllegalArgumentException("El RUT del profesor no debe estar vacío.");
