@@ -1,9 +1,9 @@
-package ga.rafaela.doo_et_estudio_danzamos_gabriella_rafaela;
+package ga.rafaela.doo_et_estudio_danzamos_gabriella_rafaela.controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 
-public class HelloController {
+public class MainController {
     @FXML
     private Label welcomeText;
 
