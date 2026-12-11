@@ -8,7 +8,7 @@
     <top>
         <VBox prefHeight="28.0" prefWidth="600.0" BorderPane.alignment="CENTER">
             <children>
-                <Label text=" Formulario de Cursos">
+                <Label styleClass="titulo" text=" Formulario de Cursos">
                     <font>
                         <Font name="System Bold Italic" size="16.0" />
                     </font></Label>
@@ -120,12 +120,12 @@
                                 <Font size="10.0" />
                             </font>
                         </CheckBox>
-                        <Label text="Intermedio" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                        <Label styleClass="seccion" text="Intermedio" GridPane.columnIndex="1" GridPane.rowIndex="4">
                             <font>
                                 <Font name="System Bold Italic" size="12.0" />
                             </font>
                         </Label>
-                        <Label text="Avanzado" GridPane.columnIndex="1" GridPane.rowIndex="8">
+                        <Label styleClass="seccion" text="Avanzado" GridPane.columnIndex="1" GridPane.rowIndex="8">
                             <font>
                                 <Font name="System Bold Italic" size="12.0" />
                             </font>
@@ -146,7 +146,7 @@
                                 <Font size="10.0" />
                             </font>
                         </CheckBox>
-                        <Label text="Básico" GridPane.columnIndex="1">
+                        <Label styleClass="seccion" text="Básico" GridPane.columnIndex="1">
                             <font>
                                 <Font name="System Bold Italic" size="12.0" />
                             </font>

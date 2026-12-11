@@ -8,11 +8,11 @@
     <top>
         <VBox prefHeight="91.0" prefWidth="765.0" BorderPane.alignment="CENTER">
             <children>
-                <Label prefHeight="17.0" prefWidth="222.0" text=" Estudio Danzamos">
+                <Label prefHeight="17.0" prefWidth="222.0" styleClass="titulo" text=" Estudio Danzamos">
                     <font>
                         <Font name="System Bold Italic" size="18.0" />
                     </font></Label>
-                <Label prefHeight="17.0" prefWidth="201.0" text="  Gestor de Cursos">
+                <Label prefHeight="17.0" prefWidth="201.0" styleClass="subtitulo" text="  Gestor de Cursos">
                     <font>
                         <Font name="System Italic" size="12.0" />
                     </font></Label>
@@ -109,7 +109,7 @@
                             <children>
                                 <Button fx:id="btnRegistrarCurso" mnemonicParsing="false" onAction="#onRegistrarCurso" prefHeight="25.0" prefWidth="115.0" text="Registrar Curso" />
                                 <Button fx:id="btnEditarCurso" alignment="CENTER" mnemonicParsing="false" onAction="#onEditarCurso" prefHeight="25.0" prefWidth="92.0" text="Editar Curso" />
-                                <Button fx:id="btnEliminar" layoutX="298.0" layoutY="10.0" mnemonicParsing="false" onAction="#onEliminarCurso" prefHeight="25.0" prefWidth="98.0" text="Eliminar Curso" />
+                                <Button fx:id="btnEliminar" layoutX="298.0" layoutY="10.0" mnemonicParsing="false" onAction="#onEliminarCurso" prefHeight="25.0" prefWidth="98.0" styleClass="button-peligro" text="Eliminar Curso" />
                             </children>
                         </HBox>
                     </children>
