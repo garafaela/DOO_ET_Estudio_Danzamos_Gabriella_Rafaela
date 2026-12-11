@@ -72,6 +72,7 @@ public abstract class Curso {
     public String getDiaCurso() {
         return diaCurso;
     }
+    // CAMBIO DÍAS PERMITIDOS: MIE-SAB > MIE-DOM
     public void setDiaCurso(String diaCurso) {
         if (diaCurso == null || (!diaCurso.equals("Miércoles") && !diaCurso.equals("Jueves") && !diaCurso.equals("Viernes") && !diaCurso.equals("Sábado") && !diaCurso.equals("Domingo")) ){
             throw new IllegalArgumentException("Día inválido. Los cursos se imparten de Miércoles a Domingo.");

@@ -17,6 +17,7 @@ public class Profesor {
     public String getRut() {
         return rut;
     }
+    // CAMBIO FORMATO RUT: '12.345.678-K' A '12345678K'
     public void setRut(String rut) {
         if (rut != null && (rut.length() == 8 || rut.length() == 9)){
             this.rut = rut;
